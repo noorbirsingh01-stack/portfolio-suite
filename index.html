@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Roast Room | Modern Cafe & Roastery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="navbar">
+        <div class="logo">THE ROAST ROOM</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#about">Our Story</a></li>
+                <li><a href="#menu">The Menu</a></li>
+                <li><a href="#location">Find Us</a></li>
+            </ul>
+        </nav>
+        <button class="btn-primary" id="reserve-btn">Reserve a Table</button>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1>Artisanal Coffee in the Heart of Amritsar</h1>
+            <p>Experience precision-brewed specialty coffee and freshly baked artisanal pastries in a space designed to inspire.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn-secondary">Explore Menu</a>
+                <a href="#location" class="btn-outline">Visit Cafe</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Menu Section -->
+    <section class="menu-section" id="menu">
+        <h2>Crafted to Perfection</h2>
+        <p class="subtitle">Our seasonal highlights</p>
+        
+        <div class="menu-grid">
+            <div class="menu-card">
+                <h3>Smoked Espresso Tonic</h3>
+                <p>Double shot specialty espresso, premium tonic water, citrus twist, poured over clear ice.</p>
+                <span class="price">₹280</span>
+            </div>
+            <div class="menu-card">
+                <h3>Cold Brew Nitro</h3>
+                <p>18-hour slow-steeped single-origin beans infused with nitrogen for a rich, creamy texture.</p>
+                <span class="price">₹310</span>
+            </div>
+            <div class="menu-card">
+                <h3>Almond Butter Croissant</h3>
+                <p>Flaky, house-baked twice-laminated pastry filled with organic almond frangipane.</p>
+                <span class="price">₹240</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Reservation Modal -->
+    <div class="modal" id="booking-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h3>Book Your Experience</h3>
+            <form id="reservation-form">
+                <input type="text" placeholder="Your Name" required id="cust-name">
+                <input type="number" placeholder="Guests" min="1" max="10" required id="cust-guests">
+                <input type="time" required id="cust-time">
+                <button type="submit" class="btn-primary">Confirm Booking</button>
+            </form>
+            <p id="success-msg" class="hidden">Your table has been reserved successfully!</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
